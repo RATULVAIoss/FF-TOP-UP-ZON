@@ -1,0 +1,1 @@
+Create a clean, responsive Game Top-Up website for Free Fire and PUBG Mobile. Include package cards with diamond/UC amounts, prices in BDT, a place for user Player ID input, and payment options for bkash, Nagad, and Rocket
